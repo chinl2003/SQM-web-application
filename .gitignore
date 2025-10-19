@@ -1,0 +1,48 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependency directories
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+coverage/
+
+# Local env files
+*.local
+.env
+.env.*.local
+
+# Editor and system files
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.tsbuildinfo
+
+# Cypress output
+/cypress/videos/
+/cypress/screenshots/
+
+# Optional cache folders (recommended to ignore)
+.cache/
+.temp/
+vite.config.timestamp-*.json
+vite.config.mjs.timestamp-*.json
+
+# Linux/macOS system junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
